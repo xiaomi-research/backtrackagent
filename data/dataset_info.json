@@ -1,0 +1,58 @@
+{
+  "mobile3m_0116_actionspace_train_qinghai": {
+  "file_name": "data/Mobile3M_0828_ActionSpace_train/data_multitask_LLaMA_qinghai.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages",
+      "images": "images"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant"
+    }
+  },
+  "mobile3m_0828_actionspace_train": {
+  "file_name": "data/Mobile3M_0828_ActionSpace_train/data_multitask_LLaMA.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages",
+      "images": "images"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant"
+    }
+  },
+  "Mobile3M_0121_judge_nextpage_qinghai": {
+  "file_name": "data/Mobile3M_drawbox_1224_judge/Mobile3M_0121_judge_nextpage_newfolder.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages",
+      "images": "images"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant"
+    }
+  },
+  "nextpage_e1_0122_27k": {
+    "file_name": "data/judgeResult_0116/reflect-genStep_qwen2_0122_judge_nextpage_multi_e1_-3k-extraStat.json",
+      "formatting": "sharegpt",
+      "columns": {
+        "messages": "messages",
+        "images": "images"
+      },
+      "tags": {
+        "role_tag": "role",
+        "content_tag": "content",
+        "user_tag": "user",
+        "assistant_tag": "assistant"
+      }
+    }
+}

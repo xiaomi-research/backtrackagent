@@ -1,0 +1,21 @@
+### model
+model_name_or_path: /wqz/mnt/wuqinzhuo/Backtrack/ckpt/qwen2_1217_ActionSpace_e3/checkpoint-6087
+
+### method
+stage: sft
+do_train: true
+finetuning_type: full
+deepspeed: examples/deepspeed/ds_z3_config.json
+
+### dataset
+dataset: reflectNo-drawbox-judge2generate-extraStat-0115-3k
+template: qwen2_vl
+cutoff_len: 4096
+max_samples: 500000
+overwrite_cache: true
+preprocessing_num_workers: 128
+tokenized_path: saves/qwen2vl/tokenized/reflectNo-drawbox-judge2generate-extraStat-0115-3k
+
+### output
+output_dir: saves/qwen2vl/sft/reflectNo-drawbox-judge2generate-extraStat-0115-3k
+overwrite_output_dir: true

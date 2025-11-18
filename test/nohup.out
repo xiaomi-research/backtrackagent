@@ -1,0 +1,68 @@
+Traceback (most recent call last):
+  File "/wqz/mnt/wuqinzhuo/Backtrack/test/test_0211_autoui_google_reflect_old.py", line 3, in <module>
+    from transformers import Qwen2VLForConditionalGeneration, AutoTokenizer, AutoProcessor                                                                                                                                                                                        
+  File "<frozen importlib._bootstrap>", line 1075, in _handle_fromlist
+  File "/opt/conda/lib/python3.10/site-packages/transformers/utils/import_utils.py", line 1755, in __getattr__
+    value = getattr(module, name)
+  File "/opt/conda/lib/python3.10/site-packages/transformers/utils/import_utils.py", line 1754, in __getattr__
+    module = self._get_module(self._class_to_module[name])
+  File "/opt/conda/lib/python3.10/site-packages/transformers/utils/import_utils.py", line 1764, in _get_module
+    return importlib.import_module("." + module_name, self.__name__)
+  File "/opt/conda/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/opt/conda/lib/python3.10/site-packages/transformers/models/auto/processing_auto.py", line 28, in <module>
+    from ...image_processing_utils import ImageProcessingMixin
+  File "/opt/conda/lib/python3.10/site-packages/transformers/image_processing_utils.py", line 21, in <module>
+    from .image_transforms import center_crop, normalize, rescale
+  File "/opt/conda/lib/python3.10/site-packages/transformers/image_transforms.py", line 22, in <module>
+    from .image_utils import (
+  File "/opt/conda/lib/python3.10/site-packages/transformers/image_utils.py", line 58, in <module>
+    from torchvision.transforms import InterpolationMode
+  File "/opt/conda/lib/python3.10/site-packages/torchvision/__init__.py", line 10, in <module>
+    from torchvision import _meta_registrations, datasets, io, models, ops, transforms, utils  # usort:skip
+  File "/opt/conda/lib/python3.10/site-packages/torchvision/models/__init__.py", line 2, in <module>
+    from .convnext import *
+  File "/opt/conda/lib/python3.10/site-packages/torchvision/models/convnext.py", line 8, in <module>
+    from ..ops.misc import Conv2dNormActivation, Permute
+  File "/opt/conda/lib/python3.10/site-packages/torchvision/ops/__init__.py", line 23, in <module>
+    from .poolers import MultiScaleRoIAlign
+  File "/opt/conda/lib/python3.10/site-packages/torchvision/ops/poolers.py", line 10, in <module>
+    from .roi_align import roi_align
+  File "/opt/conda/lib/python3.10/site-packages/torchvision/ops/roi_align.py", line 7, in <module>
+    from torch._dynamo.utils import is_compile_supported
+  File "/opt/conda/lib/python3.10/site-packages/torch/_dynamo/__init__.py", line 2, in <module>
+    from . import convert_frame, eval_frame, resume_execution
+  File "/opt/conda/lib/python3.10/site-packages/torch/_dynamo/convert_frame.py", line 48, in <module>
+    from . import config, exc, trace_rules
+  File "/opt/conda/lib/python3.10/site-packages/torch/_dynamo/exc.py", line 12, in <module>
+    from .utils import counters
+  File "/opt/conda/lib/python3.10/site-packages/torch/_dynamo/utils.py", line 1063, in <module>
+    if has_triton_package():
+  File "/opt/conda/lib/python3.10/site-packages/torch/utils/_triton.py", line 9, in has_triton_package
+    import triton
+  File "/opt/conda/lib/python3.10/site-packages/triton/__init__.py", line 8, in <module>
+    from .runtime import (
+  File "/opt/conda/lib/python3.10/site-packages/triton/runtime/__init__.py", line 1, in <module>
+    from .autotuner import (Autotuner, Config, Heuristics, autotune, heuristics)
+  File "/opt/conda/lib/python3.10/site-packages/triton/runtime/autotuner.py", line 9, in <module>
+    from ..testing import do_bench, do_bench_cudagraph
+  File "/opt/conda/lib/python3.10/site-packages/triton/testing.py", line 7, in <module>
+    from . import language as tl
+  File "/opt/conda/lib/python3.10/site-packages/triton/language/__init__.py", line 108, in <module>
+    from .random import (
+  File "/opt/conda/lib/python3.10/site-packages/triton/language/random.py", line 171, in <module>
+    def pair_uniform_to_normal(u1, u2):
+  File "/opt/conda/lib/python3.10/site-packages/triton/runtime/jit.py", line 882, in jit
+    return decorator(fn)
+  File "/opt/conda/lib/python3.10/site-packages/triton/runtime/jit.py", line 871, in decorator
+    return JITFunction(
+  File "/opt/conda/lib/python3.10/site-packages/triton/runtime/jit.py", line 704, in __init__
+    self.starting_line_number = inspect.getsourcelines(fn)[1]
+  File "/opt/conda/lib/python3.10/inspect.py", line 1131, in getsourcelines
+    return getblock(lines[lnum:]), lnum + 1
+  File "/opt/conda/lib/python3.10/inspect.py", line 1106, in getblock
+    for _token in tokens:
+  File "/opt/conda/lib/python3.10/tokenize.py", line 592, in _tokenize
+    yield TokenInfo(NAME, token, spos, epos, line)
+  File "<string>", line 1, in <lambda>
+KeyboardInterrupt
